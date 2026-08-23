@@ -3,7 +3,16 @@ import Link from "next/link";
 export default function Note() {
   return (
     <div className="p-4">
-      <h2 className="section-title mb-2">Writing</h2>
+      <h2 className="section-title mb-2">
+        Writing
+        <Link
+          href="/notes/scraps"
+          aria-label="Scraps"
+          className="ml-1 align-super text-xs text-gray-300 hover:text-navy-accent"
+        >
+          *
+        </Link>
+      </h2>
       <div className="text-text-primary">
         <div className="space-y-6">
           <div className="flex items-center">
