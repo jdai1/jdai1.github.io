@@ -4,10 +4,10 @@ export default function OneYearAtRampNote() {
   return (
     <div className="p-4">
       <Link
-        href="/notes"
+        href="/notes/scraps"
         className="text-blue-600 hover:text-blue-800 mb-4 inline-block"
       >
-        ← Back to Notes
+        ← Back to Scraps
       </Link>
       <h1 className="section-title">One year at Ramp</h1>
       <h2 className="text-gray-500 text-lg mb-6">10/4/2026</h2>

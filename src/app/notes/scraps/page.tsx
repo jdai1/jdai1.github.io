@@ -16,6 +16,16 @@ export default function Scraps() {
       <div className="text-text-primary">
         <div className="space-y-6">
           <div className="flex items-center">
+            <span className="w-20 text-sm text-gray-500">10/4/2026</span>
+            <span className="mx-3 text-gray-400">|</span>
+            <Link
+              href="/notes/scraps/oneyearatramp"
+              className="text-gray-900 hover:underline"
+            >
+              One year at Ramp
+            </Link>
+          </div>
+          <div className="flex items-center">
             <span className="w-20 text-sm text-gray-500">6/13/2026</span>
             <span className="mx-3 text-gray-400">|</span>
             <Link

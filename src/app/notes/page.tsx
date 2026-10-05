@@ -16,11 +16,6 @@ export default function Note() {
       <div className="text-text-primary">
         <div className="space-y-6">
           <div className="flex items-center">
-            <span className="text-gray-500 w-20 text-sm">10/4/2026</span>
-            <span className="text-gray-400 mx-3">|</span>
-            <Link href="/notes/oneyearatramp" className="text-gray-900 hover:underline">One year at Ramp</Link>
-          </div>
-          <div className="flex items-center">
             <span className="text-gray-500 w-20 text-sm">8/2/2026</span>
             <span className="text-gray-400 mx-3">|</span>
             <Link href="/notes/iris" className="text-gray-900 hover:underline">A tool to traverse the blogosphere</Link>
