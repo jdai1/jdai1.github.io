@@ -41,11 +41,6 @@ export default function Note() {
             <Link href="/notes/relationships" className="text-gray-900 hover:underline">Relationships</Link>
           </div>
           <div className="flex items-center">
-            <span className="text-gray-500 w-20 text-sm">12/31/2025</span>
-            <span className="text-gray-400 mx-3">|</span>
-            <Link href="/notes/2025" className="text-gray-900 hover:underline">2025</Link>
-          </div>
-          <div className="flex items-center">
             <span className="text-gray-500 w-20 text-sm">8/15/2025</span>
             <span className="text-gray-400 mx-3">|</span>
             <Link href="/notes/droppingout" className="text-gray-900 hover:underline">Dropping out... kinda</Link>
@@ -64,11 +59,6 @@ export default function Note() {
             <span className="text-gray-500 w-20 text-sm">4/29/2025</span>
             <span className="text-gray-400 mx-3">|</span>
             <Link href="/notes/research" className="text-gray-900 hover:underline">Research</Link>
-          </div>
-          <div className="flex items-center">
-            <span className="text-gray-500 w-20 text-sm">3/22/2025</span>
-            <span className="text-gray-400 mx-3">|</span>
-            <Link href="/notes/whytravel" className="text-gray-900 hover:underline">Why Travel</Link>
           </div>
           <div className="flex items-center">
             <span className="text-gray-500 w-20 text-sm">3/3/2025</span>
